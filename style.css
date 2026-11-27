@@ -45,6 +45,10 @@ h1.section-title {
     margin: 0.5em 0;
 }
 
+main:not(#landing) h1.section-title:not(:first-child) {
+    margin-top: 1.6em;
+}
+
 main#landing h1.section-title {
     margin: 0.5em auto;
     text-align: center;
@@ -102,11 +106,23 @@ ul {
     margin-bottom: 0;
 }
 
+.content-list {
+    margin-top: 0.5em;
+}
+
+.content-list li {
+    margin-bottom: 0.35em;
+}
+
+.content-list li:last-child {
+    margin-bottom: 0;
+}
+
 .course-meta {
     font-size: calc(0.85 * var(--body-text-size));
     color: color-mix(in srgb, var(--text-color), transparent 25%);
-    margin-top: 0.2em;
-    margin-bottom: 0.9em;
+    margin-top: 0;
+    margin-bottom: 0.7em;
     font-family: 'Lato', sans-serif;
     font-weight: 300;
     font-style: italic;
@@ -139,6 +155,11 @@ span.title+#byline {
     color: color-mix(in srgb, var(--text-color), transparent 25%);
 }
 
+h2 {
+    margin-top: 1.8em;
+    margin-bottom: 0.25em;
+}
+
 h2, h2 a {
     font-weight: bold;
     font-size: calc(1.2 * var(--body-text-size));
@@ -153,9 +174,10 @@ h3, h3 a {
     margin-bottom: 0.2em;
 }
 
+h2 + .course-meta,
 h3 + .course-meta,
 h3 + p {
-    margin-top: 0.15em;
+    margin-top: 0;
 }
 
 h2.publication-title {
@@ -270,6 +292,10 @@ section {
     margin-top: 1.5em;
 }
 
+main#landing > section {
+    margin-top: 2.2em;
+}
+
 main:not(#landing) section,
 main:not(#landing) article {
     width: 100%;
@@ -305,6 +331,7 @@ header {
     left: 0;
     z-index: 10;
     background-color: var(--bg-color);
+    border-bottom: 1px solid color-mix(in srgb, var(--text-color), transparent 92%);
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -433,15 +460,12 @@ p:has(img[src*="poster"]) {
     display: inline-flex;
     align-items: center;
     gap: 0.35em;
+    padding-bottom: 3px;
 }
 
 .cv-download-btn .btn-arrow {
     font-size: 1.1em;
     line-height: 1;
-}
-
-h2.cv-section-title:first-of-type {
-    margin-top: 1.0em;
 }
 
 h2.cv-section-title {
@@ -454,8 +478,12 @@ h2.cv-section-title {
     color: var(--text-color);
 }
 
+h2.cv-section-title:first-of-type {
+    margin-top: 1.4em;
+}
+
 .cv-entry {
-    margin-bottom: 1.4em;
+    margin-bottom: 1.6em;
 }
 
 .cv-header {
@@ -689,32 +717,29 @@ footer#links {
 }
 
 @media screen and (max-width: 1300px) {
-    span.title {
-        margin-top: 0;
-    }
-
-    #byline {
-        display: none;
-    }
-
     div#hero {
         gap: 2.5rem;
     }
 }
 
 @media screen and (max-width: 1000px) {
+    #byline {
+        display: none;
+    }
+
     header {
         flex-direction: column;
         justify-content: center;
-        height: 180px;
+        gap: 0.65rem;
+        height: 125px;
     }
 
     html {
-        scroll-padding-top: 190px;
+        scroll-padding-top: 135px;
     }
 
     header+* {
-        margin-top: 205px;
+        margin-top: 150px;
     }
 
     header nav {
@@ -722,12 +747,8 @@ footer#links {
     }
 
     nav ol {
-        justify-content: space-around;
-        gap: 0;
-    }
-
-    span.title {
-        padding-top: 0.5em;
+        justify-content: center;
+        gap: 2rem;
     }
 
     div#hero {
@@ -794,16 +815,33 @@ footer#links {
         --body-text-size: 18px;
     }
 
+    span.title {
+        font-size: calc(1.65 * var(--body-text-size));
+    }
+
+    nav ol {
+        gap: 1.4rem;
+    }
+
     nav ol li {
         font-size: var(--body-text-size);
     }
 
     header {
-        height: 130px;
+        height: 105px;
+        gap: 0.5rem;
+    }
+
+    html {
+        scroll-padding-top: 115px;
     }
 
     header+* {
-        margin-top: calc(130px + 2em);
+        margin-top: 130px;
+    }
+
+    footer#links {
+        margin-top: 2.5em;
     }
 
     h1.section-title {
