@@ -23,7 +23,7 @@ span.title {
 }
 
 h1 {
-    font-size: calc(2.3 * var(--body-text-size));
+    font-size: calc(2 * var(--body-text-size));
     font-weight: 900;
     line-height: 1.2;
 
@@ -43,10 +43,6 @@ h1 {
 
 h1.section-title {
     margin: 0.5em 0;
-}
-
-h1.section-title:first-child {
-    margin-top: 0;
 }
 
 main:not(#landing) h1.section-title:not(:first-child) {
@@ -322,10 +318,6 @@ section#introduction {
     margin: 0;
 }
 
-section#introduction p:first-child {
-    margin-top: 0;
-}
-
 section#introduction p:last-child {
     margin-bottom: 0;
 }
@@ -372,6 +364,7 @@ div#hero {
 
 p {
     text-align: left;
+    margin-top: 0.5em;
 }
 
 p.section-link {
