@@ -45,12 +45,16 @@ h1.section-title {
     margin: 0.5em 0;
 }
 
+h1.section-title:first-child {
+    margin-top: 0;
+}
+
 main:not(#landing) h1.section-title:not(:first-child) {
-    margin-top: 1.6em;
+    margin-top: 1.0em;
 }
 
 main#landing h1.section-title {
-    margin: 0.5em auto;
+    margin: 0 auto 0.5em;
     text-align: center;
 }
 
@@ -156,7 +160,7 @@ span.title+#byline {
 }
 
 h2 {
-    margin-top: 1.8em;
+    margin-top: 1.2em;
     margin-bottom: 0.25em;
 }
 
@@ -170,7 +174,7 @@ h3, h3 a {
     font-size: calc(1.05 * var(--body-text-size));
     font-weight: 700;
     line-height: 1.35;
-    margin-top: 1.4em;
+    margin-top: 1.2em;
     margin-bottom: 0.2em;
 }
 
@@ -182,8 +186,12 @@ h3 + p {
 
 h2.publication-title {
     font-weight: 700;
-    margin-top: 1.8em;
+    margin-top: 1.25em;
     margin-bottom: 0;
+}
+
+h1 + h2.publication-title {
+    margin-top: 0.75em;
 }
 
 p.authors,
@@ -293,13 +301,14 @@ section {
 }
 
 main#landing > section {
-    margin-top: 2.2em;
+    margin-top: 1.75rem;
 }
 
 main:not(#landing) section,
 main:not(#landing) article {
     width: 100%;
     max-width: none;
+    margin-top: 0;
 }
 
 article.post-preview {
@@ -342,7 +351,7 @@ html {
 }
 
 header+* {
-    margin-top: 145px;
+    margin-top: 135px;
 }
 
 header nav {
@@ -357,8 +366,8 @@ div#hero {
     gap: 3.5rem;
     width: 90%;
     max-width: 960px;
-    margin-top: 1.5em;
-    margin-bottom: 2em;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
 }
 
 p {
@@ -470,19 +479,19 @@ p:has(img[src*="poster"]) {
 h2.cv-section-title {
     font-size: calc(1.3 * var(--body-text-size));
     font-weight: 700;
-    margin-top: 2.2em;
-    margin-bottom: 0.9em;
+    margin-top: 1.5em;
+    margin-bottom: 0.75em;
     border-bottom: 1px solid color-mix(in srgb, var(--text-color), transparent 82%);
     padding-bottom: 0.35em;
     color: var(--text-color);
 }
 
 h2.cv-section-title:first-of-type {
-    margin-top: 1.4em;
+    margin-top: 0.8em;
 }
 
 .cv-entry {
-    margin-bottom: 1.6em;
+    margin-bottom: 1.25em;
 }
 
 .cv-header {
