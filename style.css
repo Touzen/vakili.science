@@ -455,18 +455,11 @@ p:has(img[src*="poster"]) {
     margin-bottom: 0;
 }
 
-.cv-download-btn {
+a.cv-download-btn {
     font-size: calc(0.78 * var(--body-text-size));
     white-space: nowrap;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35em;
+    display: inline-block;
     padding-bottom: 3px;
-}
-
-.cv-download-btn .btn-arrow {
-    font-size: 1.1em;
-    line-height: 1;
 }
 
 h2.cv-section-title {
