@@ -1,8 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&display=swap');
-
 :root {
-    --body-text-size: 24px;
+    --body-text-size: 20px;
 
     --bg-color: #fafafa;
     --text-color: #141414;
@@ -20,6 +17,7 @@ th {
 span.title {
     font-size: calc(1.9 * var(--body-text-size));
     font-weight: 900;
+    line-height: 1.2;
     margin-bottom: 0;
     margin-top: 30px;
     display: inline-block;
@@ -28,6 +26,7 @@ span.title {
 h1 {
     font-size: calc(2.3 * var(--body-text-size));
     font-weight: 900;
+    line-height: 1.2;
 
     margin: 0.5em 0;
     width: fit-content;
@@ -141,11 +140,13 @@ span.title+#byline {
 h2, h2 a {
     font-weight: bold;
     font-size: calc(1.2 * var(--body-text-size));
+    line-height: 1.35;
 }
 
 h3, h3 a {
     font-size: calc(1.05 * var(--body-text-size));
     font-weight: 700;
+    line-height: 1.35;
     margin-top: 1.4em;
     margin-bottom: 0.2em;
 }
@@ -236,27 +237,32 @@ body {
     align-items: center;
     background-color: var(--bg-color);
     color: var(--text-color);
+    line-height: 1.6;
 }
 
 main {
-    width: 60%;
+    width: 90%;
+    max-width: 780px;
     display: flex;
     flex-direction: column;
 }
 
 main#landing {
     width: 100%;
+    max-width: none;
     align-items: center;
 }
 
 section {
-    width: 48%;
+    width: 90%;
+    max-width: 780px;
     margin-top: 1.5em;
 }
 
 main:not(#landing) section,
 main:not(#landing) article {
     width: 100%;
+    max-width: none;
 }
 
 article.post-preview {
@@ -279,11 +285,15 @@ section#introduction p:last-child {
 }
 
 header {
-    width: 90%;
-    max-width: 1920px;
+    width: 100%;
+    box-sizing: border-box;
+    padding-inline: max(5%, calc((100% - 1140px) / 2));
     height: 150px;
     position: fixed;
-    background-color: #fafafa;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    background-color: var(--bg-color);
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -308,7 +318,8 @@ div#hero {
     align-items: center;
     justify-content: space-between;
     gap: 3.5rem;
-    width: 68%;
+    width: 90%;
+    max-width: 960px;
     margin-top: 1.5em;
     margin-bottom: 2em;
 }
@@ -477,24 +488,24 @@ h2.cv-section-title {
 
 .cv-languages-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 0.85rem;
-    margin: 1.2em 0 2em;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 3rem;
+    row-gap: 0.25rem;
+    margin: 1em 0 2em;
 }
 
 .cv-lang-card {
-    background-color: color-mix(in srgb, var(--bg-color), black 3%);
-    border: 1px solid color-mix(in srgb, var(--text-color), transparent 85%);
-    border-radius: 6px;
-    padding: 0.65em 1em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--text-color), transparent 85%);
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: baseline;
 }
 
 .cv-lang-name {
-    font-weight: 600;
-    font-size: calc(0.9 * var(--body-text-size));
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    font-size: calc(0.92 * var(--body-text-size));
 }
 
 .cv-lang-level {
@@ -657,7 +668,6 @@ footer#links {
     }
 
     div#hero {
-        width: 75%;
         gap: 2.5rem;
     }
 
@@ -667,11 +677,6 @@ footer#links {
 
     html {
         scroll-padding-top: 190px;
-    }
-
-    main,
-    section {
-        width: 75%;
     }
 }
 
@@ -698,7 +703,6 @@ footer#links {
     div#hero {
         flex-direction: column;
         align-items: center;
-        width: 85%;
         gap: 2rem;
     }
 
@@ -714,18 +718,11 @@ footer#links {
         order: 2;
         width: 100%;
     }
-
-    main,
-    section {
-        width: 85%;
-    }
 }
 
 @media screen and (max-width: 700px) {
     div#hero,
-    #hero #introduction,
     section {
-        width: 90%;
         margin-top: 1em;
     }
 
