@@ -729,8 +729,7 @@ footer#links {
     color: var(--bg-color);
 }
 
-.press-intro,
-.press-draft-note {
+.press-intro {
     margin: 1.25em 0;
     padding: 1rem 1.25rem;
     border-left: 4px solid var(--accent-color);
@@ -739,24 +738,20 @@ footer#links {
     font-size: calc(0.9 * var(--body-text-size));
 }
 
-.press-intro p,
-.press-draft-note p {
+.press-intro p {
     font-size: inherit;
     margin: 0.4em 0;
 }
 
-.press-intro p:first-child,
-.press-draft-note p:first-child {
+.press-intro p:first-child {
     margin-top: 0;
 }
 
-.press-intro p:last-child,
-.press-draft-note p:last-child {
+.press-intro p:last-child {
     margin-bottom: 0;
 }
 
-.press-intro .content-list,
-.press-draft-note .content-list {
+.press-intro .content-list {
     font-size: inherit;
 }
 
