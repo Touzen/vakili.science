@@ -1,0 +1,92 @@
+[
+  {
+    "id": "pc-for-alla-2025",
+    "type": "interview",
+    "showOnPress": true,
+    "url": "https://www.pcforalla.se/article/2909237/sa-fungerar-ai-maskininlarning.html",
+    "sv": {
+      "title": "Hemligheten bakom Chat GPT – så fungerar AI och maskininlärning",
+      "date": "September 2025",
+      "sub": "Intervju · PC för Alla",
+      "desc": "Populärvetenskaplig intervju om hur stora språkmodeller fungerar i grunden, förklarat utan antropomorfa metaforer."
+    },
+    "en": {
+      "title": "The Secret Behind ChatGPT – How AI Works",
+      "date": "September 2025",
+      "sub": "Interview · PC för Alla",
+      "desc": "Popular-science interview explaining large language models to a lay audience without anthropomorphic metaphors (“Hemligheten bakom Chat GPT – så fungerar AI och maskininlärning”)."
+    }
+  },
+  {
+    "id": "eacl-cald-pseudo-2024",
+    "type": "panel",
+    "showOnPress": false,
+    "url": null,
+    "sv": {
+      "title": "CALD-pseudo Workshop på EACL 2024",
+      "date": "Mars 2024",
+      "sub": "Paneldeltagare · Malta",
+      "desc": "Paneldiskussion om pseudonymiserad data och integritet inom språkteknologi."
+    },
+    "en": {
+      "title": "CALD-pseudo Workshop at EACL 2024",
+      "date": "March 2024",
+      "sub": "Panelist · Malta",
+      "desc": "Participated as a panelist at the CALD-pseudo workshop. The panel discussion centered on pseudonymized data and privacy in NLP."
+    }
+  },
+  {
+    "id": "bravida-2024",
+    "type": "talk",
+    "showOnPress": true,
+    "url": null,
+    "sv": {
+      "title": "AI och språkteknologi",
+      "date": "Mars 2024",
+      "sub": "Inbjuden talare · Bravida Developer Summit, Stockholm",
+      "desc": "Föredrag om forskningsläget inom språkteknologi och riskerna med stora språkmodeller för en bred publik."
+    },
+    "en": {
+      "title": "Bravida Developer Summit",
+      "date": "March 2024",
+      "sub": "Invited Speaker · Stockholm",
+      "desc": "Title: AI och språkteknologi (AI and NLP). Presented the state of the art in NLP and the risks of large language models to a lay audience."
+    }
+  },
+  {
+    "id": "rise-health-2022",
+    "type": "talk",
+    "showOnPress": true,
+    "url": null,
+    "sv": {
+      "title": "Möjligheter och utmaningar inom Klinisk NLP",
+      "date": "Oktober 2022",
+      "sub": "Keynote · RISE Health Data Workshop, Stockholm",
+      "desc": "Keynote om lovande tillämpningar och integritetsutmaningar inom klinisk språkteknologi."
+    },
+    "en": {
+      "title": "RISE Health Data Workshop",
+      "date": "October 2022",
+      "sub": "Keynote Speaker · Stockholm",
+      "desc": "Title: Möjligheter och utmaningar inom Klinisk NLP (Possibilities and Challenges in Clinical NLP). Keynote on promising applications and privacy constraints in clinical NLP."
+    }
+  },
+  {
+    "id": "umich-nlp4health-2022",
+    "type": "talk",
+    "showOnPress": false,
+    "url": null,
+    "sv": {
+      "title": "Automatic De-Identification at Stockholm University",
+      "date": "September 2022",
+      "sub": "Inbjuden talare · University of Michigan NLP4Health (digitalt)",
+      "desc": "Presentation om forskning kring automatiskt avidentifierad träningsdata för forskargruppen UMich NLP4Health."
+    },
+    "en": {
+      "title": "University of Michigan NLP4Health",
+      "date": "September 2022",
+      "sub": "Invited Speaker · Ann Arbor (Virtual)",
+      "desc": "Title: Automatic De-Identification at Stockholm University. Presented research on automatically de-identified training data to the UMich NLP4Health group."
+    }
+  }
+]

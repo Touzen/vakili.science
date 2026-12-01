@@ -1,0 +1,126 @@
+---
+layout: default
+title: Press & media
+lang: sv
+permalink: /press/
+hasPressAlternates: true
+description: Pressida för Dr. Thomas Vakili, biträdande lektor vid Stockholms universitet. Kontaktuppgifter, pressbild och ämnesområden inom AI, språkmodeller och integritet.
+---
+<section id="press" class="press-page">
+    <div class="cv-title-bar">
+        <h1 class="section-title"><span class="section-title">Press &amp; media</span></h1>
+        <nav class="press-lang-switch" aria-label="Språkval">
+            <span class="pub-btn press-lang-active" aria-current="page">Svenska</span>
+            <a class="pub-btn" href="/press/en/" hreflang="en">English</a>
+        </nav>
+    </div>
+
+    <div class="press-draft-note">
+        <p><strong>[Att skriva med egen röst — Introduktion]</strong></p>
+        <p>2–3 korta meningar som välkomnar journalister och podd-/TV-/radioproducenter: vem du är (biträdande lektor i data- och systemvetenskap vid Stockholms universitet), att du gärna kommenterar både akuta nyheter och längre bakgrundssamtal om AI, språkmodeller och integritet, samt hur snabbt du brukar kunna svara.</p>
+    </div>
+
+    <div class="press-contact-card">
+        <h2 class="press-card-title">Kontakt</h2>
+        <dl class="press-contact-list">
+            <div>
+                <dt>E-post</dt>
+                <dd><a href="mailto:thomas.vakili@dsv.su.se">thomas.vakili@dsv.su.se</a></dd>
+            </div>
+            <div>
+                <dt>Telefon</dt>
+                <dd><a href="tel:+468161659">08-16 16 59</a> <span class="press-muted">(+46 8 16 16 59)</span></dd>
+            </div>
+            <div>
+                <dt>Plats</dt>
+                <dd>Stockholm (Institutionen för data- och systemvetenskap, Stockholms universitet) &middot; studio eller på distans</dd>
+            </div>
+            <div>
+                <dt>Språk</dt>
+                <dd>Svenska, engelska</dd>
+            </div>
+            <div>
+                <dt>Format</dt>
+                <dd>Text, radio, TV, podd, bakgrundssamtal &amp; faktagranskning</dd>
+            </div>
+        </dl>
+    </div>
+
+    <h2 class="cv-section-title">Vad jag kan kommentera</h2>
+    <div class="press-draft-note">
+        <p><strong>[Att skriva med egen röst — Ämnesområden / nyhetsvinklar]</strong></p>
+        <p>Punktlista med 4–5 konkreta vinklar skrivna på rak journalistik-svenska (inte akademisk jargong):</p>
+        <ul class="content-list">
+            <li><strong>AI, språkmodeller &amp; integritet:</strong> Risker med att modeller memorerar och läcker träningsdata, känsliga uppgifter i AI-system och tekniska skyddsmetoder (t.ex. avidentifiering och syntetisk data).</li>
+            <li><strong>Hur stora språkmodeller faktiskt fungerar:</strong> Förklara LLM:er utan hype eller förmänskligande (vad de gör bra, vad de inte klarar, och varför de hallucinerar).</li>
+            <li><strong>AI i vården &amp; svensk sjukvårdsdata:</strong> Klinisk språkteknologi, journaltext, patientsekretess och avvägningen mellan nytta och integritet.</li>
+            <li><strong>Svenska, mindre språk &amp; bias:</strong> Hur väl AI fungerar på svenska och resurssvaga språk samt hur skevheter uppstår i maskininlärning.</li>
+            <li><strong>AI:s samhälls- och policypåverkan:</strong> Teknikens konsekvenser i samhället och i arbetslivet, techbranschens utveckling (ur ett forskar- och ingenjörsperspektiv, skilt från partipolitik).</li>
+        </ul>
+    </div>
+
+    <h2 class="cv-section-title">Kort presentation</h2>
+    <div class="press-draft-note">
+        <p><strong>[Att skriva med egen röst — Kopieringsbar bio]</strong></p>
+        <ul class="content-list">
+            <li><strong>Enmeningspresentation (för bildtext/faktaruta):</strong> Titel, lärosäte och kärnämne (biträdande lektor i data- och systemvetenskap vid Stockholms universitet, forskar om integritetsskyddande språkteknologi och stora språkmodeller).</li>
+            <li><strong>Kort bio (3–4 meningar):</strong> Disputerade 2026 vid Stockholms universitet på en avhandling om integritetsskydd i språkmodeller, civilingenjör från KTH, och tidigare bakgrund som data engineer/utvecklare i techbranschen (bl.a. Netlight, Spotify, PostNord, Truecaller).</li>
+        </ul>
+    </div>
+
+    <h2 class="cv-section-title">Pressbild</h2>
+    <div class="press-photo-card">
+        <img src="/images/thomas.jpg" alt="Porträttfoto av Thomas Vakili vid Stockholms universitet" width="220" height="220" />
+        <div class="press-photo-meta">
+            <p><strong>Porträttfoto</strong></p>
+            <p class="press-muted">JPEG &middot; 1683 &times; 1684 px &middot; Foto: Åse Karlén</p>
+            <p>Fri att använda i redaktionella sammanhang med angivande av fotograf.</p>
+            <a class="pub-btn" href="/images/thomas.jpg" download="thomas-vakili-press.jpg">&darr; Ladda ner pressbild</a>
+        </div>
+    </div>
+
+    <h2 class="cv-section-title">I media och publika föredrag</h2>
+    {% for item in media %}
+        {% if item.showOnPress %}
+        <div class="cv-entry">
+            <div class="cv-header">
+                <h3 class="cv-title">
+                    {% if item.url %}
+                    <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.sv.title }}</a>
+                    {% else %}
+                    {{ item.sv.title }}
+                    {% endif %}
+                </h3>
+                <span class="cv-date">{{ item.sv.date }}</span>
+            </div>
+            <p class="cv-sub">{{ item.sv.sub }}</p>
+            <p class="cv-desc">{{ item.sv.desc }}</p>
+        </div>
+        {% endif %}
+    {% endfor %}
+
+    {% assign selected_posts = pressBlogPosts.sv %}
+    {% if selected_posts.size == 0 %}
+        {% assign selected_posts = pressBlogPosts.all %}
+    {% endif %}
+    {% if selected_posts.size > 0 %}
+    <h2 class="cv-section-title">Utvalda texter</h2>
+    <p class="press-muted">Populärvetenskapliga texter och kommentarer från min blogg <a href="https://thomasvakili.se/" target="_blank" rel="noopener noreferrer">thomasvakili.se</a>.</p>
+    {% for post in selected_posts %}
+    <div class="cv-entry">
+        <div class="cv-header">
+            <h3 class="cv-title">
+                <a href="{{ post.url }}" target="_blank" rel="noopener noreferrer">{{ post.title }}</a>
+            </h3>
+            <span class="cv-date">{{ post.date }}</span>
+        </div>
+        {% if post.lang != "sv" %}
+        <p class="cv-sub">På engelska &middot; thomasvakili.se</p>
+        {% endif %}
+        {% if post.description %}
+        <p class="cv-desc">{{ post.description }}</p>
+        {% endif %}
+    </div>
+    {% endfor %}
+    {% endif %}
+</section>

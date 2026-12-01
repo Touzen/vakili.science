@@ -161,50 +161,22 @@ permalink: /cv/
 
     <h2 class="cv-section-title">Dissemination</h2>
 
+    {% for item in media %}
     <div class="cv-entry">
         <div class="cv-header">
-            <h3 class="cv-title">The Secret Behind ChatGPT &ndash; How AI Works</h3>
-            <span class="cv-date">September 2025</span>
+            <h3 class="cv-title">
+                {% if item.url %}
+                <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.en.title }}</a>
+                {% else %}
+                {{ item.en.title }}
+                {% endif %}
+            </h3>
+            <span class="cv-date">{{ item.en.date }}</span>
         </div>
-        <p class="cv-sub">Interview &bull; <em>PC f&ouml;r Alla</em></p>
-        <p class="cv-desc">Popular-science interview explaining large language models to a lay audience without anthropomorphic metaphors (<em>&ldquo;Hemligheten bakom Chat GPT &ndash; s&aring; fungerar AI&rdquo;</em>).</p>
+        <p class="cv-sub">{{ item.en.sub }}</p>
+        <p class="cv-desc">{{ item.en.desc }}</p>
     </div>
-
-    <div class="cv-entry">
-        <div class="cv-header">
-            <h3 class="cv-title">CALD-pseudo Workshop at EACL 2024</h3>
-            <span class="cv-date">March 2024</span>
-        </div>
-        <p class="cv-sub">Panelist &bull; Malta</p>
-        <p class="cv-desc">Participated as a panelist at the CALD-pseudo workshop. The panel discussion centered on pseudonymized data and privacy in NLP.</p>
-    </div>
-
-    <div class="cv-entry">
-        <div class="cv-header">
-            <h3 class="cv-title">Bravida Developer Summit</h3>
-            <span class="cv-date">March 2024</span>
-        </div>
-        <p class="cv-sub">Invited Speaker &bull; Stockholm</p>
-        <p class="cv-desc"><em>Title: AI och spr&aring;kteknologi (AI and NLP).</em> Presented the state of the art in NLP and the risks of large language models to a lay audience.</p>
-    </div>
-
-    <div class="cv-entry">
-        <div class="cv-header">
-            <h3 class="cv-title">RISE Health Data Workshop</h3>
-            <span class="cv-date">October 2022</span>
-        </div>
-        <p class="cv-sub">Keynote Speaker &bull; Stockholm</p>
-        <p class="cv-desc"><em>Title: M&ouml;jligheter och utmaningar inom Klinisk NLP (Possibilities and Challenges in Clinical NLP).</em> Keynote on promising applications and privacy constraints in clinical NLP.</p>
-    </div>
-
-    <div class="cv-entry">
-        <div class="cv-header">
-            <h3 class="cv-title">University of Michigan NLP4Health</h3>
-            <span class="cv-date">September 2022</span>
-        </div>
-        <p class="cv-sub">Invited Speaker &bull; Ann Arbor (Virtual)</p>
-        <p class="cv-desc"><em>Title: Automatic De-Identification at Stockholm University.</em> Presented research on automatically de-identified training data to the UMich NLP4Health group.</p>
-    </div>
+    {% endfor %}
 
     <h2 class="cv-section-title">Publications &amp; Theses</h2>
     <p class="section-link">A complete list of peer-reviewed papers, journals, and preprints is available on the <a href="/publications/">Publications</a> page.</p>
