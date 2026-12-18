@@ -134,7 +134,32 @@
           ]
         }
         </script>
-        <script defer src="https://hej.touzen.net/tjena.js" data-website-id="101f7429-6ab6-4fbf-93c2-069bcaa9d906"></script>
+        <script>
+        (function () {
+          var ua = navigator.userAgent || "";
+          var allowedLLMs = /ChatGPT-User|OAI-SearchBot|Claude-User|Claude-SearchBot|Perplexity-User|PerplexityBot|Google-Agent|Meta-ExternalFetcher/i;
+          var blockedBots = /Googlebot|GoogleOther|bingbot|Sogou|Baiduspider|YandexBot|DuckDuckBot|Applebot|bitdiscovery|Dataprovider|AhrefsBot|SemrushBot|MJ12bot|DotBot|Bytespider|GPTBot|ClaudeBot|CCBot|HeadlessChrome|PhantomJS|Puppeteer|Playwright|Selenium|Python|curl|wget|Scrapy|Go-http-client/i;
+
+          function loadUmami() {
+            var s = document.createElement("script");
+            s.defer = true;
+            s.src = "https://hej.touzen.net/tjena.js";
+            s.dataset.websiteId = "101f7429-6ab6-4fbf-93c2-069bcaa9d906";
+            document.head.appendChild(s);
+          }
+
+          if (allowedLLMs.test(ua)) {
+            loadUmami();
+            return;
+          }
+
+          if (navigator.webdriver === true || !navigator.languages || !navigator.languages.length || blockedBots.test(ua)) {
+            return;
+          }
+
+          loadUmami();
+        })();
+        </script>
     </head>
     <body>
         <header id="home">
